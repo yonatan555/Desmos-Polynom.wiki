@@ -1,4 +1,5 @@
-# Hi ,we are 2 students who studing in Ariel University where located in Israel , this project is a contiune to pervious polynom Project ,(when now we have 3 diffrent Objects are implemting functions) in this project we have 2 mainly classes ComplexFunction and Gui_Function (which implements the complexFunction class, via we will draw the functions we got).
+# 
+Hi ,we are 2 students who studing in Ariel University where located in Israel , this project is a contiune to pervious polynom Project ,(when now we have 3 diffrent Objects are implemting functions) in this project we have 2 mainly classes ComplexFunction and Gui_Function (which implements the complexFunction class, via we will draw the functions we got).
 
 The whole project is based finnaly to draw functions based on ComplexFunction,Polynom,Monom.
 
