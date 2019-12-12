@@ -12,7 +12,4 @@ ComplexFunction cf1 = new ComplexFunction("mul", new Polynom("x"), new Polynom("
 
 These functions should create this Graph:
 
-![](<a href="http://www.up2me.co.il/v.php?file=31507001.jpg"><img src="http://www.up2me.co.il/thumbs/31507001.jpg" alt="Up2Me העלאת תמונות"  border="0" /></a>)
-
-![](http://www.up2me.co.il/v.php?file=31507001.jpg)
-
+http://www.up2me.co.il/imgs/31507001.jpg
