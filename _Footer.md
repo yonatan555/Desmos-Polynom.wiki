@@ -16,4 +16,3 @@ These functions should create this Graph:
 
 ![](http://www.up2me.co.il/v.php?file=31507001.jpg)
 
-![](http://www.up2me.co.il/imgs/31507001.jpg)
