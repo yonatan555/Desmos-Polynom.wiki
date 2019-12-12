@@ -26,5 +26,7 @@ Monom("4x^2")
 and there are three mainly functions 
 
 F(X) func - that compute the Y value in X point .
+
 intialFromString is getting a new ComplexFunction , and intialize it based a string is got to fucntion.
+
 and Equal function is decied if two diffrrent function/complex functions are the same.
